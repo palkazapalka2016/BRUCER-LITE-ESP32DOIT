@@ -75,15 +75,15 @@ static const uint8_t ADC2 = 8;
 
 #define CC1101_GDO0_PIN -1
 #define CC1101_SS_PIN -1
-#define CC1101_MOSI_PIN SPI_MOSI_PIN
-#define CC1101_SCK_PIN SPI_SCK_PIN
-#define CC1101_MISO_PIN SPI_MISO_PIN
+#define CC1101_MOSI_PIN -1
+#define CC1101_SCK_PIN -1
+#define CC1101_MISO_PIN -1
 
-#define NRF24_CE_PIN -1
-#define NRF24_SS_PIN -1
-#define NRF24_MOSI_PIN SPI_MOSI_PIN
-#define NRF24_SCK_PIN SPI_SCK_PIN
-#define NRF24_MISO_PIN SPI_MISO_PIN
+#define NRF24_CE_PIN 27
+#define NRF24_SS_PIN 26
+#define NRF24_MOSI_PIN 14
+#define NRF24_SCK_PIN 21
+#define NRF24_MISO_PIN 13
 
 #define FP 1
 #define FM 1
